@@ -129,6 +129,13 @@
   .copied{color:var(--accent);font-weight:700;margin:10px 0 0;min-height:28px}
   .full{width:100%;margin-top:20px}
   .foot{color:var(--muted);font-size:16px;margin-top:36px;text-align:center}
+  .articles{margin-top:22px;padding:22px 20px;border:1.5px solid var(--line);border-radius:20px;background:var(--surface);box-shadow:var(--shadow)}
+  .articles h2{margin-top:0}
+  .articles ul{margin:6px 0 4px;padding-left:26px}
+  .articles li{margin:12px 0}
+  .articles a{color:var(--accent);font-weight:700;font-size:19px;text-decoration:none}
+  .articles a:active{text-decoration:underline}
+  .articles .art-desc{color:var(--muted);font-size:16px;display:block;line-height:1.5}
 </style>
 </head>
 <body>
@@ -189,6 +196,19 @@
     <button class="btn ghost full" id="copyBtn" type="button" style="display:none">复制这段话</button>
     <p class="copied" id="copiedMsg"></p>
   </div>
+
+  <section class="articles">
+    <h2>常见问题文章</h2>
+    <p class="sub">点开一篇，照着一步一步做。</p>
+    <ul>
+      <li><a href="shou-ji-nei-cun-bu-gou.html">手机内存不够怎么办</a><span class="art-desc">存储空间不足，装不了软件、拍不了照片，怎么清理腾地方。</span></li>
+      <li><a href="wei-xin-deng-bu-shang.html">微信登不上怎么办</a><span class="art-desc">微信一直转圈、登录失败、收不到验证码，一步一步排查。</span></li>
+      <li><a href="shou-ji-lian-bu-shang-wang.html">手机连不上网怎么办</a><span class="art-desc">打不开网页、微信发不出去，分清是 Wi-Fi 还是流量的事。</span></li>
+      <li><a href="mai-er-shou-shou-ji-zen-me-yan-ji.html">买二手手机怎么验机不被骗</a><span class="art-desc">下单之前问清什么、怎么验机，少踩坑。</span></li>
+      <li><a href="zen-me-shi-bie-dian-xin-zha-pian.html">怎么识别电信诈骗</a><span class="art-desc">冒充客服、警察、熟人要钱要验证码，都是骗子。</span></li>
+      <li><a href="zhang-hao-mi-ma-wang-le-zen-me-ban.html">账号密码忘了怎么办</a><span class="art-desc">密码不对登不上，怎么自己找回来。</span></li>
+    </ul>
+  </section>
 
   <p class="foot">拿不准的先别乱点、别乱付钱，截图发给我看。</p>
 </main>
